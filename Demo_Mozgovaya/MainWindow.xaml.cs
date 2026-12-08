@@ -115,13 +115,29 @@ namespace Demo_Mozgovaya
 
         private void BtnLogout_Click(object sender, RoutedEventArgs e)
         {
-        
+            // Если пользователь гость — сразу переходим ко входу
+            if (CurrentUser.IsGuest)
+            {
+                CurrentUser.Clear();
+                MainFrame.Navigate(new LoginPage());
+
+                while (MainFrame.CanGoBack)
+                {
+                    MainFrame.RemoveBackEntry();
+                }
+
+                return;
+            }
+
+            // Для авторизованного пользователя запрашиваем подтверждение
             var answer = MessageBox.Show("Вы точно хотите выйти?", "Выход", MessageBoxButton.YesNo, MessageBoxImage.Question);
+
             if (answer != MessageBoxResult.Yes)
                 return;
 
             CurrentUser.Clear();
             MainFrame.Navigate(new LoginPage());
+
             while (MainFrame.CanGoBack)
             {
                 MainFrame.RemoveBackEntry();
