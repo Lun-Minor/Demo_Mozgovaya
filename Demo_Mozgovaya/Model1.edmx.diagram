@@ -4,27 +4,27 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="df73264396d24f7e89471e8464390359" Name="Diagram1">
-        <EntityTypeShape EntityType="Toys_sellingModel.Category" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.Manufacture" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.Order" Width="1.5" PointX="3" PointY="11.375" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.Order_Tovar" Width="1.5" PointX="5.25" PointY="3.375" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.Product" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.PVZ" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.Role" Width="1.5" PointX="1.5" PointY="17.5" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.Status" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.Supplier" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="7" IsExpanded="true" />
-        <EntityTypeShape EntityType="Toys_sellingModel.User" Width="1.5" PointX="0.75" PointY="14" IsExpanded="true" />
-        <AssociationConnector Association="Toys_sellingModel.FK_Product_Category" ManuallyRouted="false" />
-        <AssociationConnector Association="Toys_sellingModel.FK_Product_Manufacture" ManuallyRouted="false" />
-        <AssociationConnector Association="Toys_sellingModel.FK_Order_PVZ" ManuallyRouted="false" />
-        <AssociationConnector Association="Toys_sellingModel.FK_Order_Status" ManuallyRouted="false" />
-        <AssociationConnector Association="Toys_sellingModel.FK_Order_Tovar_Order" ManuallyRouted="false" />
-        <AssociationConnector Association="Toys_sellingModel.FK_Order_User" ManuallyRouted="false" />
-        <AssociationConnector Association="Toys_sellingModel.FK_Order_Tovar_Product" ManuallyRouted="false" />
-        <AssociationConnector Association="Toys_sellingModel.FK_Product_Supplier" ManuallyRouted="false" />
-        <AssociationConnector Association="Toys_sellingModel.FK_User_Role" ManuallyRouted="false" />
+      <Diagram DiagramId="68944293d91d4cf2814be23d0172b7ed" Name="Diagram1">
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.Category" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.Manufacture" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.Order" Width="1.5" PointX="3" PointY="11.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.Order_Tovar" Width="1.5" PointX="5.25" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.Product" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.PVZ" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.Role" Width="1.5" PointX="1.5" PointY="17.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.Status" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.Supplier" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="Toys_selling_Mozgovaya_2Model.User" Width="1.5" PointX="0.75" PointY="14" IsExpanded="true" />
+        <AssociationConnector Association="Toys_selling_Mozgovaya_2Model.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="Toys_selling_Mozgovaya_2Model.FK_Product_Manufacture" ManuallyRouted="false" />
+        <AssociationConnector Association="Toys_selling_Mozgovaya_2Model.FK_Order_PVZ" ManuallyRouted="false" />
+        <AssociationConnector Association="Toys_selling_Mozgovaya_2Model.FK_Order_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="Toys_selling_Mozgovaya_2Model.FK_Order_Tovar_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="Toys_selling_Mozgovaya_2Model.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="Toys_selling_Mozgovaya_2Model.FK_Order_Tovar_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="Toys_selling_Mozgovaya_2Model.FK_Product_Supplier" ManuallyRouted="false" />
+        <AssociationConnector Association="Toys_selling_Mozgovaya_2Model.FK_User_Role" ManuallyRouted="false" />
       </Diagram>
     </edmx:Diagrams>
   </edmx:Designer>

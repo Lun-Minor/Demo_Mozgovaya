@@ -4,7 +4,7 @@
   <edmx:Runtime>
     <!-- SSDL content -->
     <edmx:StorageModels>
-      <Schema Namespace="Хранилище Toys_sellingModel" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+      <Schema Namespace="Хранилище Toys_selling_Mozgovaya_2Model" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
         <EntityType Name="Category">
           <Key>
             <PropertyRef Name="ID_Category" />
@@ -217,7 +217,7 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <EntityContainer Name="Хранилище Toys_sellingModelContainer">
+        <EntityContainer Name="Хранилище Toys_selling_Mozgovaya_2ModelContainer">
           <EntitySet Name="Category" EntityType="Self.Category" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Manufacture" EntityType="Self.Manufacture" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Order" EntityType="Self.Order" Schema="dbo" store:Type="Tables" />
@@ -270,7 +270,7 @@
     </edmx:StorageModels>
     <!-- CSDL content -->
     <edmx:ConceptualModels>
-      <Schema Namespace="Toys_sellingModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+      <Schema Namespace="Toys_selling_Mozgovaya_2Model" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
         <EntityType Name="Category">
           <Key>
             <PropertyRef Name="ID_Category" />
@@ -501,7 +501,7 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <EntityContainer Name="Toys_sellingEntities" annotation:LazyLoadingEnabled="true">
+        <EntityContainer Name="Toys_selling_Entities" annotation:LazyLoadingEnabled="true">
           <EntitySet Name="Category" EntityType="Self.Category" />
           <EntitySet Name="Manufacture" EntityType="Self.Manufacture" />
           <EntitySet Name="Order" EntityType="Self.Order" />
@@ -555,9 +555,9 @@
     <!-- C-S mapping content -->
     <edmx:Mappings>
       <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
-        <EntityContainerMapping StorageEntityContainer="Хранилище Toys_sellingModelContainer" CdmEntityContainer="Toys_sellingEntities">
+        <EntityContainerMapping StorageEntityContainer="Хранилище Toys_selling_Mozgovaya_2ModelContainer" CdmEntityContainer="Toys_selling_Entities">
           <EntitySetMapping Name="Category">
-            <EntityTypeMapping TypeName="Toys_sellingModel.Category">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.Category">
               <MappingFragment StoreEntitySet="Category">
                 <ScalarProperty Name="ID_Category" ColumnName="ID_Category" />
                 <ScalarProperty Name="Name" ColumnName="Name" />
@@ -565,7 +565,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="Manufacture">
-            <EntityTypeMapping TypeName="Toys_sellingModel.Manufacture">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.Manufacture">
               <MappingFragment StoreEntitySet="Manufacture">
                 <ScalarProperty Name="ID_Manufacture" ColumnName="ID_Manufacture" />
                 <ScalarProperty Name="Name" ColumnName="Name" />
@@ -573,7 +573,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="Order">
-            <EntityTypeMapping TypeName="Toys_sellingModel.Order">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.Order">
               <MappingFragment StoreEntitySet="Order">
                 <ScalarProperty Name="ID_Order" ColumnName="ID_Order" />
                 <ScalarProperty Name="Date_order" ColumnName="Date_order" />
@@ -586,7 +586,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="Order_Tovar">
-            <EntityTypeMapping TypeName="Toys_sellingModel.Order_Tovar">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.Order_Tovar">
               <MappingFragment StoreEntitySet="Order_Tovar">
                 <ScalarProperty Name="ID_Order" ColumnName="ID_Order" />
                 <ScalarProperty Name="ID_Tovar" ColumnName="ID_Tovar" />
@@ -595,7 +595,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="Product">
-            <EntityTypeMapping TypeName="Toys_sellingModel.Product">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.Product">
               <MappingFragment StoreEntitySet="Product">
                 <ScalarProperty Name="ID_Tovar" ColumnName="ID_Tovar" />
                 <ScalarProperty Name="Articul" ColumnName="Articul" />
@@ -613,7 +613,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="PVZ">
-            <EntityTypeMapping TypeName="Toys_sellingModel.PVZ">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.PVZ">
               <MappingFragment StoreEntitySet="PVZ">
                 <ScalarProperty Name="ID_PVZ" ColumnName="ID_PVZ" />
                 <ScalarProperty Name="Addres" ColumnName="Addres" />
@@ -621,7 +621,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="Role">
-            <EntityTypeMapping TypeName="Toys_sellingModel.Role">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.Role">
               <MappingFragment StoreEntitySet="Role">
                 <ScalarProperty Name="ID_Role" ColumnName="ID_Role" />
                 <ScalarProperty Name="Name" ColumnName="Name" />
@@ -629,7 +629,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="Status">
-            <EntityTypeMapping TypeName="Toys_sellingModel.Status">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.Status">
               <MappingFragment StoreEntitySet="Status">
                 <ScalarProperty Name="ID_Status" ColumnName="ID_Status" />
                 <ScalarProperty Name="Name" ColumnName="Name" />
@@ -637,7 +637,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="Supplier">
-            <EntityTypeMapping TypeName="Toys_sellingModel.Supplier">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.Supplier">
               <MappingFragment StoreEntitySet="Supplier">
                 <ScalarProperty Name="ID_Supplier" ColumnName="ID_Supplier" />
                 <ScalarProperty Name="Name" ColumnName="Name" />
@@ -645,7 +645,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="sysdiagrams">
-            <EntityTypeMapping TypeName="Toys_sellingModel.sysdiagrams">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.sysdiagrams">
               <MappingFragment StoreEntitySet="sysdiagrams">
                 <ScalarProperty Name="name" ColumnName="name" />
                 <ScalarProperty Name="principal_id" ColumnName="principal_id" />
@@ -656,7 +656,7 @@
             </EntityTypeMapping>
           </EntitySetMapping>
           <EntitySetMapping Name="User">
-            <EntityTypeMapping TypeName="Toys_sellingModel.User">
+            <EntityTypeMapping TypeName="Toys_selling_Mozgovaya_2Model.User">
               <MappingFragment StoreEntitySet="User">
                 <ScalarProperty Name="ID_User" ColumnName="ID_User" />
                 <ScalarProperty Name="ID_Role" ColumnName="ID_Role" />

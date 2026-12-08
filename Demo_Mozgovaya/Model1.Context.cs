@@ -13,10 +13,10 @@ namespace Demo_Mozgovaya
     using System.Data.Entity;
     using System.Data.Entity.Infrastructure;
     
-    public partial class Toys_sellingEntities : DbContext
+    public partial class Toys_selling_Entities : DbContext
     {
-        public Toys_sellingEntities()
-            : base("name=Toys_sellingEntities")
+        public Toys_selling_Entities()
+            : base("name=Toys_selling_Entities")
         {
         }
     

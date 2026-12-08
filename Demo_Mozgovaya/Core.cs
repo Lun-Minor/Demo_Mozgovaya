@@ -9,9 +9,9 @@ namespace Demo_Mozgovaya
     public static class Core
     {
 
-        public static Toys_sellingEntities NewContext()
+        public static Toys_selling_Entities NewContext()
         {
-            return new Toys_sellingEntities();
+            return new Toys_selling_Entities();
         }
     }
 }
