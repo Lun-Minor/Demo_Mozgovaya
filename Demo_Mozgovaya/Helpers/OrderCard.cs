@@ -24,7 +24,7 @@ namespace Demo_Mozgovaya.Helpers
             DateOrder = o.Date_order.ToString("dd.MM.yyyy");
             DateDelivery = o.Date_delivery.ToString("dd.MM.yyyy");
             Items = string.Join("\n", lines.OrderBy(t => t.ID_Tovar).Select(t => " " + (t.Product != null ? t.Product.Articul + " — " + t.Product.Name : "товар " + t.ID_Tovar) + " × " + t.Quantity));
-            Articul = string.Join(", ", lines.OrderBy(t => t.ID_Tovar).Select(t => (t.Product != null ? t.Product.Articul : "№ " + t.ID_Tovar) + " × " + t.Quantity));
+            Articul = string.Join(", ", lines.OrderBy(t => t.ID_Tovar).Select(t => (t.Product != null ? t.Product.Articul : "№ " + t.ID_Tovar)));
 
         }
         public string Articul { get; private set; }

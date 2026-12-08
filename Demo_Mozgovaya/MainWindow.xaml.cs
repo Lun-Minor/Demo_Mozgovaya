@@ -114,6 +114,11 @@ namespace Demo_Mozgovaya
 
         private void BtnLogout_Click(object sender, RoutedEventArgs e)
         {
+
+            var answer = MessageBox.Show("Вы точно хотите выйти?", "Выход", MessageBoxButton.YesNo, MessageBoxImage.Question);
+            if (answer != MessageBoxResult.Yes)
+                return;
+
             CurrentUser.Clear();
             MainFrame.Navigate(new LoginPage());
             while (MainFrame.CanGoBack)
