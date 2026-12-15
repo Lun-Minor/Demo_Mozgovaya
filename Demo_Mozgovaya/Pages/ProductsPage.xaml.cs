@@ -22,7 +22,7 @@ namespace Demo_Mozgovaya.Pages
     {
         private List<SupplierFilter> _supplierFilters = new List<SupplierFilter>();
         private List<ProductCard> _all = new List<ProductCard>();
-        private bool _ready; //Фильтры применяются только после загрузки страницы
+        private bool _ready; 
 
         public ProductsPage()
         {
